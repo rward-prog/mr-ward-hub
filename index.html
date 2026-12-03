@@ -388,7 +388,7 @@
 /* ============================================================
    EDIT YOUR PROJECTS HERE
    To add a project: copy a { title, topic, type, url } line into
-   the right unit. Types: Review activity, Unit review, Simulation, Activity, Project, Lesson, Practice.
+   the right unit. Types: Review activity, Unit review, Simulation, Activity, Project, Lesson, Practice, Tool.
    To add a unit: copy a { name, projects: [...] } block.
    Later, swap the vercel.app links for clean subdomains,
    like https://energy.robmward.com
@@ -475,7 +475,8 @@ const HUB = [
       {
         name: "General",
         projects: [
-          { title: "Calculator Practice", topic: "Calculator skills", type: "Practice", url: "https://calculator-practice-iota.vercel.app/" }
+          { title: "Calculator Practice", topic: "Calculator skills", type: "Practice", url: "https://calculator-practice-iota.vercel.app/" },
+          { title: "Paper Roller Coaster Planner", topic: "Design and plan a paper roller coaster", type: "Tool", url: "https://rollercoaster-planning.vercel.app/" }
         ]
       }
     ]
@@ -517,7 +518,8 @@ const FILTERS = [
   { value: "Project", label: "Projects" },
   { value: "Activity", label: "Activities" },
   { value: "Lesson", label: "Lessons" },
-  { value: "Practice", label: "Practice" }
+  { value: "Practice", label: "Practice" },
+  { value: "Tool", label: "Tools" }
 ];
 
 const hub = document.getElementById("hub");
